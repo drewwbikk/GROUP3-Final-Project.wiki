@@ -1,6 +1,6 @@
-## Routing, settings up redundant ADDS, and joining users to domain
+## Routing & AD DS
 
-### machines setup
+### Network Table
 
 | Hostname        | IP & Subnet    | Gateway    | DNS Server  | Domain       |
 | --------------- | -------------- | ---------- | ----------- | -----------  |
@@ -21,7 +21,7 @@ the primary DNS was set as `8.8.8.8`, and to test outside connectivity, we pinge
 
 ![firewall-ping](https://user-images.githubusercontent.com/61421800/114434725-54311c80-9b91-11eb-835f-d60c9aebe3ed.PNG)
   
-## Setting up redundant ADDS
+## Redundant AD DS Setup
 
 To setup redundant ADDS, setup 2 domain controllers. First, dc1 was setup and configured with `sconfig`, and were set to match the screenshot below.
 ![dc1-sconfig-network](https://user-images.githubusercontent.com/61421800/114435420-20a2c200-9b92-11eb-8d56-5d25f78a46b2.PNG)
@@ -38,7 +38,7 @@ Next to create the group3.local domain, the following command is ran
 Install-ADDSForest -DomainName group3.local
 ```
 
-dc01 must be restarted to save changes. Now on mgmt01, after it is properly networked it needs to be joined to the `group3.local` domain. To do this go to the control panel, navigate to System and Security -> System -> Computer name, Domain and Workgroup and changed it from workgroup to member of domain `group3.local`. On Server Manager, install the AD DS and AD LDS Tools, DHCP Server Tools, DNS Server Tools, and the File Service Tools features to mgmt01. At this point add dc01 as a managed server.   
+dc01 must be restarted to save changes. Now on mgmt01, after it is properly networked it needs to be joined to the `group3.local` domain. To do this go to the control panel, navigate to System and Security -> System -> Computer name, domain and workgroup settings and changed it from workgroup to member of domain `group3.local`. On Server Manager, install the AD DS and AD LDS Tools, DHCP Server Tools, DNS Server Tools, and the File Service Tools features to mgmt01. At this point add dc01 as a managed server.   
  
 ![mgmt01-roles-and-features](https://user-images.githubusercontent.com/61421800/114440046-abd28680-9b97-11eb-8a23-b42e393a06e6.PNG)
 
@@ -53,6 +53,12 @@ At this point dc01 is all setup, and now dc02 can be configured. Again, `sconfig
 After all the tools and featured were installed, the computer was promoted as a domain controller, and was added to the existing domain. 
 
 
-## Joining wks1 and wks2 to the domain
+## Joining wks01 & wks02 to the Domain
 
-pass
+Joining wks01 and wks02 to the domain is similar to mgmt01. Set a temporary IP address to grant network access before DHCP is set up. The following is the configuration of wks01, and any following wks machines should be modeled after this, until DHCP is set. Then, routing will be set to use DHCP to obtain its IP address.
+
+![network](https://user-images.githubusercontent.com/70914096/114468990-56f43780-9bba-11eb-9372-bcc5fe82bbb8.png)
+
+Then, navigate to the Control Panel. Then, navigate through System and Security -> System -> Computer name, domain and workgroup settings. Click on Change settings, and change the hostname and add the wks to the group3.local domain by entering Domain Admin credentials. To save these changes, the machine must be restarted.
+
+Once the machine restarts, you should be able to log in through the domain. 
