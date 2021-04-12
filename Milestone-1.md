@@ -28,6 +28,7 @@ Following this configuration, use a networked machine with access to a web brows
 ## Redundant AD DS Setup
 
 To setup redundant ADDS, setup 2 domain controllers. First, dc1 was setup and configured with `sconfig`, and were set to match the screenshot below.
+
 ![dc1-sconfig-network](https://user-images.githubusercontent.com/61421800/114435420-20a2c200-9b92-11eb-8d56-5d25f78a46b2.PNG)
 
 After the network was setup, the hostname was changed to be set as `DC01-GROUP3`. Next ADDS is installed on dc1 via a powershell terminal. The following command is ran
