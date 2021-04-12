@@ -20,6 +20,10 @@ First the firewall needs to be setup. We made sure the first Network Adapter is 
 the primary DNS was set as `8.8.8.8`, and to test outside connectivity, we pinged champlain.edu, and all the packets were transmitted, meaning any of the devices connected to the firewall, will have internet connection.
 
 ![firewall-ping](https://user-images.githubusercontent.com/61421800/114434725-54311c80-9b91-11eb-835f-d60c9aebe3ed.PNG)
+
+Following this configuration, use a networked machine with access to a web browser and browse to the default gateway (172.16.1.2). Login using `admin/pfsense`, and follow the general setup. Be sure to change the hostname to fw01, and change the domain to group3.local. Then, under the WAN interface, be sure the following option is **unchecked**:
+
+![fwsetup](https://user-images.githubusercontent.com/70914096/114470491-fc100f80-9bbc-11eb-9c67-940d76f78c96.png)
   
 ## Redundant AD DS Setup
 
