@@ -1,3 +1,14 @@
+## Demo video
+
+The following video shows:
+
+* Working routing, so all the machines setup have connectivity to each other, as well as connection to the outside. 
+* wks01 and wks02 joined to domain
+* Redundant ADDS, allowing for either domain controllers to go offline, but still allow ad, wks01, wks01, and mgmt01 to function.
+* mgmt01, dc1, dc2, wks1, wks2 represented in active directory infrastructure.
+
+link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
+
 ## Routing & AD DS
 
 ### Network Table
@@ -68,13 +79,3 @@ Then, navigate to the Control Panel. Then, navigate through System and Security 
 
 Once the machine restarts, you should be able to log in through the domain. 
 
-## Demo video
-
-The following video shows:
-
-* Working routing, so all the machines setup have connectivity to each other, as well as connection to the outside. 
-* wks01 and wks02 joined to domain
-* Redundant ADDS, allowing for either domain controllers to go offline, but still allow ad, wks01, wks01, and mgmt01 to function.
-* mgmt01, dc1, dc2, wks1, wks2 represented in active directory infrastructure.
-
-link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
