@@ -62,7 +62,7 @@ After all the tools and featured were installed, the computer was promoted as a 
 
 Joining wks01 and wks02 to the domain is similar to mgmt01. Set a temporary IP address to grant network access before DHCP is set up. The following is the configuration of wks01, and any following wks machines should be modeled after this, until DHCP is set. Then, routing will be set to use DHCP to obtain its IP address.
 
-![network](https://user-images.githubusercontent.com/70914096/114468990-56f43780-9bba-11eb-9372-bcc5fe82bbb8.png)
+![network](https://user-images.githubusercontent.com/70914096/114473601-9161d280-9bc2-11eb-915d-1e0d6f414501.png)
 
 Then, navigate to the Control Panel. Then, navigate through System and Security -> System -> Computer name, domain and workgroup settings. Click on Change settings, and change the hostname and add the wks to the group3.local domain by entering Domain Admin credentials. To save these changes, the machine must be restarted.
 
