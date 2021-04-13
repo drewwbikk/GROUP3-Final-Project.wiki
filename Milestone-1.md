@@ -68,7 +68,11 @@ At this point dc01 is all setup, and now dc02 can be configured. Again, `sconfig
 
 After all the tools and featured were installed, the computer was promoted as a domain controller, and was added to the existing domain. 
 
+On dc02 the dns forwarder needs to set from dc01 to the firewall as shown in the screenshot below.
 
+![dc2-forwarding-to-dc1-3](https://user-images.githubusercontent.com/61421800/114481492-a7778f00-9bd2-11eb-9cf0-f66bd05a9b3e.PNG)
+
+![dc2-forwarding-to-dc1](https://user-images.githubusercontent.com/61421800/114481491-a7778f00-9bd2-11eb-9f56-e71d187ade17.PNG)
 ## Joining wks01 & wks02 to the Domain
 
 Joining wks01 and wks02 to the domain is similar to mgmt01. Set a temporary IP address to grant network access before DHCP is set up. The following is the configuration of wks01, and any following wks machines should be modeled after this, until DHCP is set. Then, routing will be set to use DHCP to obtain its IP address.
