@@ -14,6 +14,8 @@ link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) tabl
 | --------------- | -------------- | ---------- | ----------- | -----------  |
 | dhcp01-group3   | 172.16.1.10/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
 | dhcp02-group3   | 172.16.1.11/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
+| mgmt02-group3   | 172.16.1.__/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
+| util-group3     | 172.16.1.15/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
 | wks01-group3    | DHCP           |            |             |              |
 | wks02-group3    | DHCP           |            |             |              |
 
