@@ -7,6 +7,8 @@ The following video shows:
 * Redundant ADDS, allowing for either domain controllers to go offline, but still allow ad, wks01, wks01, and mgmt01 to function.
 * mgmt01, dc1, dc2, wks1, wks2 represented in active directory infrastructure.
 
+Video demonstration viewable [here](https://drive.google.com/file/d/1T8gJ3tBwQURR1fdLhkXLoaZ1A89C6VR9/view?usp=sharing)
+
 link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
 
 ## Routing & AD DS
