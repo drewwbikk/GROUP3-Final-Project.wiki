@@ -12,14 +12,12 @@ link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) tabl
 
 | Hostname        | IP & Subnet    | Gateway    | DNS Server  | Domain       |
 | --------------- | -------------- | ---------- | ----------- | -----------  |
-| fw01-group3     | 172.16.1.2/24  | 10.0.17.12 | 8.8.8.8     | N/A          |
-| mgmt01-group3   | 172.16.1.14/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
-| dc01-group3     | 172.16.1.12/24 | 172.16.1.2 | 127.0.0.1   | group3.local |
-| dc02-group3     | 172.16.1.13/24 | 172.16.1.2 | 127.0.0.1   | group3.local |
-| wks01-group3    | 172.16.1.98/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
-| wks02-group3    | 172.16.1.99/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
+| dhcp01-group3   | 172.16.1.10/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
+| dhcp02-group3   | 172.16.1.11/24 | 172.16.1.2 | 172.16.1.12 | group3.local |
+| wks01-group3    | DHCP           |            |             |              |
+| wks02-group3    | DHCP           |            |             |              |
 
-### Joining a Linux Server to a Windows Active Directory Domain
+## Joining a Linux Server to a Windows Active Directory Domain
 
 Use the following command to install the packages needed: 
 
