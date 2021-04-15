@@ -2,11 +2,14 @@
 
 The following video shows:
 
-* insert
+* Redundant Linux DHCP works
+* Ansible Controller and nodes are configured
+* Util is domain joined
+* MGMT02 configured
 
 Video demonstration viewable soon
 
-link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
+Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
 
 ### Network Table
 
