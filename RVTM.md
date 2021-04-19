@@ -16,3 +16,51 @@
 | 12|Use Ansible to install a yum package. | |
 | 13|Use Ansible to add a new Linux local user can be an SSH user or one with a password.| |
 | 14| Use Ansible to add a new Windows domain user. | |
+
+## Test 1
+
+pass
+
+## Test 2
+
+pass
+
+## Test 3
+
+pass
+
+## Test 4
+
+passs
+
+## Test 5
+
+pass
+
+## Test 6
+
+pass
+
+## Test 7
+
+pass
+
+## Test 8
+
+pass
+
+## Test 9
+
+pass
+
+## Test 10
+
+pass
+
+## Test 11
+
+pass
+
+## Test 12
+
+pass
