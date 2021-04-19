@@ -2,8 +2,6 @@
 
 [[Home]]
 
-***
-
 [[RVTM]]
 
 [[Milestone 1]]
