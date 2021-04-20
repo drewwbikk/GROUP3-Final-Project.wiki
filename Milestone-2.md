@@ -65,3 +65,51 @@ Then the command below was run to apply the changes
 ```
 sudo netplan apply
 ```
+
+## Configuring ansible
+
+Ansible was installed on mgmt02 to a allow ansible commands to be run on multiple systems. Ansible and some packages were installed with the command
+```
+sudo apt install ansible sshpass python3-paramiko
+```
+To verify installation check the version of ansible
+
+```
+ansible --version
+```
+![ansible-version](https://user-images.githubusercontent.com/61421800/115466117-9d224a00-a1fd-11eb-8e44-6627115a6950.PNG)
+
+
+Next create a file which will contain all the hosts to run ansible commands. Groups can also be specified so a certain ansible command will only run for certain hosts.  
+
+![inventory-tx](https://user-images.githubusercontent.com/61421800/115471211-9992c100-a205-11eb-9c13-5c50ecc19508.PNG)
+
+
+## Managing Linux/CentOS machines with ansible
+First an RSA key must be generated on mgmt02. When prompted enter a secure password
+```
+ssh-keygen -t rsa
+```
+
+![generating rsa key](https://user-images.githubusercontent.com/61421800/115471636-4bca8880-a206-11eb-8cf9-8731b17bcfeb.PNG)
+
+After the key must be copied to all the desired linux/CentOS machines
+
+```
+ssh-copyid -i /home/gropu3-adm/.ssh/id_rsa.pub [user]@[enter machine name]
+```
+
+Then to run commands first run commands
+```
+eval $(ssh-agent)
+ssh-add -t 14400
+```
+
+Then the ansible commands can be run, make sure the inventory.txt file contains all the machines to run commands on with ansible. 
+```
+ansible linux -i inventory.txt -m ping -u deployer
+```
+![linux-ping](https://user-images.githubusercontent.com/61421800/115472076-0fe3f300-a207-11eb-87e0-b027df1cae9d.PNG)
+
+## Managing Windows machines with ansible
+For windows make sure OpenSSH is running on the
