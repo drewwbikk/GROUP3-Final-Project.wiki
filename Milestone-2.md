@@ -86,6 +86,9 @@ Next create a file which will contain all the hosts to run ansible commands. Gro
 
 
 ## Managing Linux/CentOS machines with ansible
+
+For all the machines to be managed, we also created a sudo user called deployer which will run the ansible commands. 
+
 First an RSA key must be generated on mgmt02. When prompted enter a secure password
 ```
 ssh-keygen -t rsa
@@ -106,10 +109,26 @@ ssh-add -t 14400
 ```
 
 Then the ansible commands can be run, make sure the inventory.txt file contains all the machines to run commands on with ansible. 
-```
-ansible linux -i inventory.txt -m ping -u deployer
-```
+
 ![linux-ping](https://user-images.githubusercontent.com/61421800/115472076-0fe3f300-a207-11eb-87e0-b027df1cae9d.PNG)
 
 ## Managing Windows machines with ansible
-For windows make sure OpenSSH is running on the
+For windows make sure OpenSSH is running on the machines for dc01 and dc02 it was not enabled, to enable the service, run the commands:
+```
+Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0
+Start-Service sshd
+Set-Service -Name sshd -StartupType 'Automatic'
+```
+Next set the powershell to be the default shell for SSH
+```
+Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force
+```
+Next ssh from mgmt02 to all the windows machines and accept the ssh key, use the following syntax 
+```
+ssh user@domain@computer
+```
+Update the inventory file again, and now ansible commands can be sent to all the windows machines.
+
+![windows-ping](https://user-images.githubusercontent.com/61421800/115473120-21c69580-a209-11eb-9fd1-9c6aabfe1bd1.PNG)
+
