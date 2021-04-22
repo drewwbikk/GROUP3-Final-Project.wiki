@@ -145,7 +145,5 @@ Populate it with the proper configuration data to set up the service. Since our 
 Our setup looks like the following:
 DHCP01:
 
-Update the inventory file again, and now ansible commands can be sent to all the windows machines.
-
-![windows-ping](https://user-images.githubusercontent.com/61421800/115473120-21c69580-a209-11eb-9fd1-9c6aabfe1bd1.PNG)
+![dhcp-1](https://i.ibb.co/LxgppJf/dhcpd-1.jpg)
 
