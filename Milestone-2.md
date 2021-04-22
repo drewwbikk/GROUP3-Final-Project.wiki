@@ -132,3 +132,20 @@ Update the inventory file again, and now ansible commands can be sent to all the
 
 ![windows-ping](https://user-images.githubusercontent.com/61421800/115473120-21c69580-a209-11eb-9fd1-9c6aabfe1bd1.PNG)
 
+## Redundant DHCP
+To set up redundant DHCP across 2 linux servers, first install the DHCP server with the following:
+```
+yum install dhcp
+```
+After installation, the configuration file will be viewable at:
+```
+/etc/dhcp/dhcpd.conf
+```
+Populate it with the proper configuration data to set up the service. Since our configuration calls for 2 servers hosting the service redundantly, this setup needs to tell the server both about how we want to assign addresses, and also the fact that there's another server giving IP addresses, so they don't conflict with each other. 
+Our setup looks like the following:
+DHCP01:
+
+Update the inventory file again, and now ansible commands can be sent to all the windows machines.
+
+![windows-ping](https://user-images.githubusercontent.com/61421800/115473120-21c69580-a209-11eb-9fd1-9c6aabfe1bd1.PNG)
+
