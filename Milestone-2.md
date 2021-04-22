@@ -142,8 +142,18 @@ After installation, the configuration file will be viewable at:
 /etc/dhcp/dhcpd.conf
 ```
 Populate it with the proper configuration data to set up the service. Since our configuration calls for 2 servers hosting the service redundantly, this setup needs to tell the server both about how we want to assign addresses, and also the fact that there's another server giving IP addresses, so they don't conflict with each other. 
-Our setup looks like the following:
-DHCP01:
+</br>Our setup looks like the following:
+</br>DHCP01:
 
 ![dhcp-1](https://i.ibb.co/LxgppJf/dhcpd-1.jpg)
-
+</br>and our DHCP02:
+![dhcp-2](https://i.ibb.co/syyt8Cg/dhcpd-2.jpg)
+</br>
+</br>After setting the configuration, make sure to allow the proper ports on both servers:
+```
+sudo firewall-cmd --add-service=dhcp --permanent
+sudo firewall-cmd --add-port=647/udp --permanent
+sudo firewall-cmd --reload
+```
+This allows both the DHCP service to communicate, as well as the two servers to communicate with each other over UDP port 647. 
+</br>At this point, both servers should be working to provide IP addresses without conflict, and either one can be turned off and still function completely independently. 
