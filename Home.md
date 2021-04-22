@@ -16,6 +16,6 @@ Welcome to the GROUP3-Final-Project wiki!
 | [docker-group3]()   | 172.16.1.5/24  | ubuntu machine with docker|  
 | [util-group3]()     | 172.16.1.15/24 | utility machine |  
 
-##Milestone deliverables:
+## Milestone deliverables:
 * [milestone 1](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-1) 
 * [milestone 2](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-2)
