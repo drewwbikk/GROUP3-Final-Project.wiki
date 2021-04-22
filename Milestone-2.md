@@ -147,6 +147,7 @@ Populate it with the proper configuration data to set up the service. Since our 
 
 ![dhcp-1](https://i.ibb.co/LxgppJf/dhcpd-1.jpg)
 <br>and our DHCP02:
+<br>
 ![dhcp-2](https://i.ibb.co/syyt8Cg/dhcpd-2.jpg)
 <br>
 <br>After setting the configuration, make sure to allow the proper ports on both servers:
