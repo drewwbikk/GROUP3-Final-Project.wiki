@@ -7,7 +7,7 @@ The following video shows:
 * Util is domain joined
 * MGMT02 configured
 
-Video demonstration viewable soon
+Video demonstration viewable [here](https://drive.google.com/file/d/1phaKZGeLxdt7DvOYMOt8hESE8RsLuZKR/view?usp=sharing).
 
 Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
 
