@@ -45,4 +45,7 @@ ansible-playbook -i inventory.txt roles/install_packages.yml -u deployer -K
 
 ![ansible-install-packages](https://user-images.githubusercontent.com/61421800/115907582-16f14800-a437-11eb-9725-71b578c6a29f.PNG)
 
+## Using Ansible to create Windows domain user
+
+## Using Ansible to create Linux user which can be a SSH user or one with a password
 
