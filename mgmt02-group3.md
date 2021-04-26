@@ -6,7 +6,7 @@ mgmt01 is an ubuntu machine which will manage all the linux based machines. The 
 sudo useradd group3-adm
 sudo usermod sudo group3-adm
 ```
-Next the hostname of mgmt02 was changed, and the files located at /etc/hosts and /etc/cloud/cloud.cfg were changed and preserve the new name of the machine. 
+Next the hostname of mgmt02 was changed, and the files located at [/etc/hosts](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/hosts) and [/etc/cloud/cloud.cfg](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/cloud.cfg) were changed and preserve the new name of the machine. 
 
 ![mgmt02-configured](https://user-images.githubusercontent.com/61421800/114904391-d023a280-9de5-11eb-8eed-5b7cefc9eb89.PNG)
 ![cloud-cfg](https://user-images.githubusercontent.com/61421800/114904375-cb5eee80-9de5-11eb-85cf-ce628e1e1f68.PNG)
@@ -17,7 +17,7 @@ Finally the command below was executed
 hostnamectl set-hostname mgmt02-group3
 ```
 
-To configure mgmt02's networking, the file located at /etc/netplan/00-installer-config.yaml was edited to reflect the screenshot below
+To configure mgmt02's networking, the file located at [/etc/netplan/00-installer-config.yaml](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/00-installer-config.yaml) was edited to reflect the screenshot below
 
 ![netplan](https://user-images.githubusercontent.com/61421800/114904767-30b2df80-9de6-11eb-9c4f-291f3eefbfcc.PNG)
 
