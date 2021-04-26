@@ -32,7 +32,7 @@ Next an ansible playbook was created. Below is a screenshot of the file. [Here](
 
 ![install_packages](https://user-images.githubusercontent.com/61421800/115906777-fb397200-a435-11eb-8f50-4ecf97b7dbaa.PNG)
 
-To run the playbook run the commands
+Before running the playbook, run the commands
 
 ```
 eval $(ssh-agent)
@@ -46,6 +46,26 @@ ansible-playbook -i inventory.txt roles/install_packages.yml -u deployer -K
 ![ansible-install-packages](https://user-images.githubusercontent.com/61421800/115907582-16f14800-a437-11eb-9725-71b578c6a29f.PNG)
 
 ## Using Ansible to create Windows domain user
+Adding a windows domain user with ansible is easy with the `community.windows.win_domain_user` plugin. This plugin is not installed by default. To install run the following command 
+
+```
+ansible-galaxy collection install community.windows
+```
+
+Next the playbook can be created to look like the screenshot below. Notice that for the password field, this is in plain-text. [Here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/ansible/roles/create_windows_domain_user.yml) is a link to the playbook as well.
+
+![create-windows-user](https://user-images.githubusercontent.com/61421800/116138616-080ecd80-a6a3-11eb-9135-6b285a7ff23d.PNG)
+
+Before running the playbook run the commands
+```
+eval $(ssh-agent)
+ssh-add -t 14400
+```
+Now the playbook can be run with the command
+```
+ansible-playbook -i inventory.txt roles/create_windows_domain_user.yml --ask-pass
+```
+![create-windows-user-run](https://user-images.githubusercontent.com/61421800/116139483-0c87b600-a6a4-11eb-91ba-81ceb7ff3188.PNG)
 
 ## Using Ansible to create Linux user which can be a SSH user or one with a password
 
