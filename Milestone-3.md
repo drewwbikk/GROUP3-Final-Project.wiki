@@ -24,13 +24,13 @@ Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) tabl
 
 
 ## Using Ansible to install yum packages and apt-get packages
-Using an ansible playbook it is very simple to install yum packages on centos machines and apt-get packages on ubuntu machines. The [inventory.txt](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/updated-inventory.txt) was updated so that the ubuntu machines and centos machines are in their own separate group. 
+Using an ansible playbook it is very simple to install yum packages on centos machines and apt-get packages on ubuntu machines. The [inventory.txt](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/ansible/updated-inventory.txt) was updated so that the ubuntu machines and centos machines are in their own separate group. 
 
 ![updated-inventory](https://user-images.githubusercontent.com/61421800/115905947-d98bbb00-a434-11eb-8002-7fa20247369e.PNG)
 
-Next an ansible playbook was created. Below is a screenshot of the file. [Here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/install_packages.yml) is a link to the file syntax as well. 
+Next an ansible playbook was created. Below is a screenshot of the file. [Here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/ansible/roles/install_packages.yml) is a link to the file syntax as well. 
 
-![install_packages](https://user-images.githubusercontent.com/61421800/115906777-fb397200-a435-11eb-8f50-4ecf97b7dbaa.PNG)
+![install_packages](https://user-images.githubusercontent.com/61421800/116141205-5f626d00-a6a6-11eb-9705-f3824121233c.PNG)
 
 Before running the playbook, run the commands
 
@@ -43,7 +43,8 @@ Next run the ansible command below, note the -K flag, also the user deployer was
 ansible-playbook -i inventory.txt roles/install_packages.yml -u deployer -K
 ```
 
-![ansible-install-packages](https://user-images.githubusercontent.com/61421800/115907582-16f14800-a437-11eb-9725-71b578c6a29f.PNG)
+![ansible-install-packages](https://user-images.githubusercontent.com/61421800/116141125-43f76200-a6a6-11eb-9724-001c6d8b8bc4.PNG)
+
 
 ## Using Ansible to create Windows domain user
 Adding a windows domain user with ansible is easy with the `community.windows.win_domain_user` plugin. This plugin is not installed by default. To install run the following command 
