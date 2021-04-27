@@ -125,7 +125,7 @@ Create the security group and add users you want to be linux admins.
 To add the linux-admins to the sudoers group in linux: add the following line to the sudoers file: 
 
 ```
-%DOMAIN.NAME\\domain\ admins ALL=(ALL) ALL
+%DOMAIN.NAME\\linux-admins ALL=(ALL) ALL
 ```
 
 ![sudoers](https://user-images.githubusercontent.com/70914096/116325115-6913cf80-a78f-11eb-9149-022ad24851b6.png)
