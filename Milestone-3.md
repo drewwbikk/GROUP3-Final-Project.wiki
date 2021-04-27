@@ -76,6 +76,32 @@ pass
 
 ## Creating a DFS share
 
+Install the File Server role on dfs01 and dfs02.
+
+Via Computer Management on dfs01, create a new Share named ‘dfs01’ with a folder path of C:\dfs01 which allows Admins full access & others read-only access.
+
+![new share](https://user-images.githubusercontent.com/70914096/116173198-27751d00-a6da-11eb-9a8b-3d2dbc04cbf4.png)
+
+Do the same on dfs02, changing the server and path names where appropriate.
+
+Install DFS Management Tools feature as a Remote Server Administration Tool for File Services on mgmt01. 
+
+Add the DFS Namespace and DFS Replication server roles for File and Storage Services on mgmt01. 
+
+Add DFS Replication server role to both dfs01 and dfs02. Open the DFS Management Console under File & Storage Services on mgmt01.
+
+Create a new DFS Namespace on mgmt01, making it a namespace server.
+
+Name the namespace “dfsshare”, editing the share permissions to allow all users read & write to a local path of C:\DFSRoots\dfshare for a domain-based namespace.
+
+![namespace](https://user-images.githubusercontent.com/70914096/116173433-93f01c00-a6da-11eb-8ff0-a3b100e6f183.png)
+
+Select a domain-based namespace to create. When finished, your domain-based DFS Namespace should look like the following:
+
+![namespace server](https://user-images.githubusercontent.com/70914096/116173555-cf8ae600-a6da-11eb-8509-52d4413d2a65.png)
+
+## Creating Domain Group Policy that moves wks01 and wks02 profiles to a DFS share
+
 pass
 
 ## Creating Domain Group Policy to set a corporate wallpaper
@@ -83,10 +109,6 @@ pass
 pass
 
 ## Creating Domain Group Policy to allow RDP between wks01 and wks02
-
-pass
-
-## Creating Domain Group Policy that moves wks01 and wks02 profiles to a DFS share
 
 pass
 
