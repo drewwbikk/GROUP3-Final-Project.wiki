@@ -19,6 +19,8 @@ Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) tabl
 | mgmt02-group3   | 172.16.1.151/24| 172.16.1.2 | 172.16.1.12, 13 | group3.local |
 | docker-group3   | 172.16.1.5/24  | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
 | util-group3     | 172.16.1.15/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+| dfs01-group3    | 172.16.1.98/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+| dfs02-group3    | 172.16.1.99/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
 | wks01-group3    | DHCP           |            |                 |              |
 | wks02-group3    | DHCP           |            |                 |              |
 
@@ -70,3 +72,24 @@ ansible-playbook -i inventory.txt roles/create_windows_domain_user.yml --ask-pas
 
 ## Using Ansible to create Linux user which can be a SSH user or one with a password
 
+pass
+
+## Creating a DFS share
+
+pass
+
+## Creating Domain Group Policy to set a corporate wallpaper
+
+pass
+
+## Creating Domain Group Policy to allow RDP between wks01 and wks02
+
+pass
+
+## Creating Domain Group Policy that moves wks01 and wks02 profiles to a DFS share
+
+pass
+
+## Creating Domain Security Group for Linux Sudo
+
+pass
