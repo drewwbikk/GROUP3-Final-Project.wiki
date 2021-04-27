@@ -102,7 +102,13 @@ Select a domain-based namespace to create. When finished, your domain-based DFS 
 
 ## Creating Domain Group Policy that moves wks01 and wks02 profiles to a DFS share
 
-pass
+In DFS Management on mgmt01, create a new folder names R_Profiles.
+
+Add dfs01 and dfs02 as Folder Targets, and create the replication group to sync them when prompted. 
+
+Make the primary member dfs01 and select Full-Mesh.
+
+help
 
 ## Creating Domain Group Policy to set a corporate wallpaper
 
