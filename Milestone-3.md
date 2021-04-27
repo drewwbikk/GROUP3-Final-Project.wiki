@@ -120,4 +120,8 @@ pass
 
 ## Creating Domain Security Group for Linux Sudo
 
-pass
+Create the security group and add users you want to be linux admins. 
+
+Then, add the following to the sudoers file on applicable linux machines:
+
+![sudoers](https://user-images.githubusercontent.com/70914096/116325115-6913cf80-a78f-11eb-9149-022ad24851b6.png)
