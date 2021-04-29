@@ -72,7 +72,29 @@ ansible-playbook -i inventory.txt roles/create_windows_domain_user.yml --ask-pas
 
 ## Using Ansible to create Linux user which can be a SSH user or one with a password
 
-pass
+Creating a linux user which can log in with a ssh key or a password requires for one package and one asnible collection to be installed. Run the following commands to install both.
+
+```
+ansible-galaxy install ansible.posix
+sudo apt-get install -y whois
+```
+Next create the playbook file, so it looks similar to the screenshot below, but do not copy the password. 
+
+![create_linux_user-syntax](https://user-images.githubusercontent.com/61421800/116488470-7351ce80-a860-11eb-9764-127baf4ce163.PNG)
+
+For setting a password for a linux account it is not as simple as in a windows account as it can't be in plain text. Instead the password provided must be the hashed password. To do this use mkpasswd which needs to be installed to mgmt02 with the command
+
+Then run the command below, and it will bring a prompt to enter the password for the account. Then it will append the encrypted password to the yml file, so it saves typing out every letter of the encrypted password.
+```
+mkpasswd --method=sha-512 >> roles/create_linux_users.yml
+```
+
+Now the playbook is ready, run the following command, notice the -K flag, this is important. Enter the password for the user deployer.
+
+```
+ansible-playbook -i inventory.txt roles/create_linux_users.yml -u deployer -K
+```
+![create_linux_user-run](https://user-images.githubusercontent.com/61421800/116488467-72b93800-a860-11eb-96fc-738440676619.PNG)
 
 ## Creating a DFS share
 
