@@ -72,7 +72,7 @@ ansible-playbook -i inventory.txt roles/create_windows_domain_user.yml --ask-pas
 
 ## Using Ansible to create Linux user which can be a SSH user or one with a password
 
-Creating a linux user which can log in with a ssh key or a password requires for one package and one asnible collection to be installed. Run the following commands to install both.
+Creating a linux user which can log in with a ssh key or a password requires for one package and one ansible collection to be installed. Run the following commands to install both.
 
 ```
 ansible-galaxy install ansible.posix
