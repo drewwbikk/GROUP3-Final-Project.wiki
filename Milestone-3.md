@@ -6,7 +6,7 @@ The following video shows:
 *
 * 
 
-Video demonstration viewable [here](https://drive.google.com/file/d/1phaKZGeLxdt7DvOYMOt8hESE8RsLuZKR/view?usp=sharing).
+Video demonstration viewable soon
 
 Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
 
