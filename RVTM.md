@@ -64,3 +64,28 @@ pass
 ## Test 12
 
 pass
+
+## Test 13
+
+To demonstrate that ansible was used to create a new Linux local user can be an SSH user or one with a password, the following playbook was ran. 
+
+![create_linux_user-syntax](https://user-images.githubusercontent.com/61421800/116488470-7351ce80-a860-11eb-9764-127baf4ce163.PNG)
+
+To run the playbook the following command was used
+
+```
+ansible-playbook -i inventory.txt roles/create_linux_users.yml -u deployer -K
+```
+
+The screenshot is a result of the playbook running. This is the expected and successful result.
+
+![create_linux_user-run](https://user-images.githubusercontent.com/61421800/116488467-72b93800-a860-11eb-96fc-738440676619.PNG)
+
+To prove the users have been created, both the `ansible-ssh` and `ansible` user can be logged in from mgmt02
+
+![ssh-ansible](https://user-images.githubusercontent.com/61421800/116495409-d3e90780-a870-11eb-9f16-8a40821638ab.PNG)
+![ansible-ssh-docker](https://user-images.githubusercontent.com/61421800/116495412-d5b2cb00-a870-11eb-9d93-b13ccbef3a2e.PNG)
+
+**need to add ssh with ansible-ssh**
+
+## Test 14
