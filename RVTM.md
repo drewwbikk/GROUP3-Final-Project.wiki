@@ -89,3 +89,18 @@ To prove the users have been created, both the `ansible-ssh` and `ansible` user 
 **need to add ssh with ansible-ssh**
 
 ## Test 14
+![create-windows-user](https://user-images.githubusercontent.com/61421800/116138616-080ecd80-a6a3-11eb-9135-6b285a7ff23d.PNG)
+
+Before running the playbook run the commands
+```
+eval $(ssh-agent)
+ssh-add -t 14400
+```
+Now the playbook can be run with the command
+```
+ansible-playbook -i inventory.txt roles/create_windows_domain_user.yml --ask-pass
+```
+![create-windows-user-run](https://user-images.githubusercontent.com/61421800/116139483-0c87b600-a6a4-11eb-91ba-81ceb7ff3188.PNG)
+
+
+![ansible-user-windows](https://user-images.githubusercontent.com/61421800/116496045-2545c680-a872-11eb-91f2-dfde4412a6cc.PNG)
