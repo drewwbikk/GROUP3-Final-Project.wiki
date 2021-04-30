@@ -186,7 +186,27 @@ Apply all changes and sign into a workstation. You should see the wallpaper set!
 
 ## Creating Domain Group Policy to allow RDP between wks01 and wks02
 
-pass
+Open Active Directory Users and Computers. Then, create a new Global Security Group called "RDP Group" that contains all users you wish to allow to use Remote Desktop Services. This Security Group should be located inside your created OU.
+
+Then, open Group Policy Management. Inside the OU, create a new GPO called "rdp-allow." Set the Security Filtering to Domain Computers, and in Delegation, make sure Authenticated Users and Domain Users can read the policy.
+
+Right-click and edit the GPO. There are a couple of different policies that need to be applied here. First, navigate to Computer Configuration -> Policies -> Administrative Templates -> Windows Components -> Remove Desktop Services -> Remote Desktop Session Host.
+
+Click on Connections, and enable the policy "Allow users to connect remotely by using Remote Desktop Services."
+
+Then, go back and click on Security, and enable the policy "Require user authentication for remote connections by using Network Level Authentication."
+
+Now, navigate to Computer Configuration -> Preferences -> Control Panel Settings.
+
+Right-click on Local Users and Groups and Create a new Local Group. 
+
+Select Update as the Action. In the Group name dropdown, select Remote Desktop Users. Then, add your RDP Group security group to members. It should look similar to the following:
+
+![rdp users](https://user-images.githubusercontent.com/70914096/116763937-4c74d300-a9ed-11eb-96d5-d70620cb8da7.png)
+
+Now, apply the group policy and force group policy update on the applicable machines using `gpupdate /force` on Powershell as an Administrator.
+
+From here, you should be able to use Remote Desktop to connect to other workstations.
 
 ## Creating Domain Security Group for Linux Sudo
 
