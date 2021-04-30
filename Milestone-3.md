@@ -190,12 +190,14 @@ pass
 
 ## Creating Domain Security Group for Linux Sudo
 
-Create the security group and add users you want to be linux admins. 
+In Active Directory Users and Computers, create a Global Security Group called `linux-admins`. Add all users you want to have sudo on domain-joined linux machines to this security group.
 
-To add the linux-admins to the sudoers group in linux: add the following line to the sudoers file: 
+Add the linux-admins group to the sudoers file in linux by adding the following line to the sudoers file:
 
 ```
 %DOMAIN.NAME\\linux-admins ALL=(ALL) ALL
 ```
+
+It should look like the screenshot below:
 
 ![sudoers](https://user-images.githubusercontent.com/70914096/116325115-6913cf80-a78f-11eb-9149-022ad24851b6.png)
