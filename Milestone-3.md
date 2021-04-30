@@ -124,17 +124,65 @@ Select a domain-based namespace to create. When finished, your domain-based DFS 
 
 ## Creating Domain Group Policy that moves wks01 and wks02 profiles to a DFS share
 
-In DFS Management on mgmt01, create a new folder names R_Profiles.
+In DFS Management on mgmt01, create a new namespace called "Users"
 
-Add dfs01 and dfs02 as Folder Targets, and create the replication group to sync them when prompted. 
+Inside the namespace, create a "Users" folder, and add dfs01 and dfs02 as Folder Targets, and then create the replication group to sync them when prompted. 
 
-Make the primary member dfs01 and select Full-Mesh.
+On the primary replication member, edit the share permissions to match the screenshot below:
 
-help
+![share permissions](https://user-images.githubusercontent.com/70914096/116751411-fb0b1a80-a9d1-11eb-8e2a-32e479ccc891.png)
+
+Now, create the Organizational Unit that will contain the Users and Computers you want to sync profiles on.
+
+Select all users in the OU, and right-click, select Properties. In the Profile tab, set the profile path to: \\domain.name\users\users\%username%, as well as connect the Home folder to the same path, mapping a drive. 
+
+![paths](https://user-images.githubusercontent.com/70914096/116751771-85ec1500-a9d2-11eb-8802-a73dce33d113.png)
+
+Now, it's time to create the Group Policy Object. In the OU you created, create a Global Security group called "Folder Redirection Users" and add all users that will have roaming profiles as members. 
+
+In Group Policy Management, create a new GPO and link it to your new OU, called "Folder Redirection Settings." In Security Filtering, add the Folder Redirection Users security group you created. It should look similar to this:
+
+![gpo](https://user-images.githubusercontent.com/70914096/116752083-f85cf500-a9d2-11eb-85fa-891946fdee22.png)
+
+Now, in the Delegation tab, ensure that Domain Computers and Authenticated users can read the GPO. 
+
+Right-click the GPO, and edit it. Navigate to User Configuration -> Policies -> Windows Settings -> Folder Redirection.
+
+Right-click on Documents, select Properties, and match the settings to the screenshot below:
+
+![documents](https://user-images.githubusercontent.com/70914096/116752376-7c16e180-a9d3-11eb-995b-0c97f09412fd.png)
+
+For Pictures, Music, and Videos, match the settings to the screenshot below:
+
+![other items](https://user-images.githubusercontent.com/70914096/116752460-9bae0a00-a9d3-11eb-8445-6f92dc744c2f.png)
+
+For all other items, match the settings to the screenshot below:
+
+![other items 2](https://user-images.githubusercontent.com/70914096/116752716-fe070a80-a9d3-11eb-8c31-5ff1d6118bb8.png)
+
+Once complete, log into one of the workstations, and files will start to be synced. Also, you will see a mapped user drive containing all of the user's files.
+
+![mapped drive](https://user-images.githubusercontent.com/70914096/116752924-4c1c0e00-a9d4-11eb-9185-3e80bb97b333.png)
 
 ## Creating Domain Group Policy to set a corporate wallpaper
 
-pass
+On mgmt01's Server Manager, navigate to Tools -> Group Policy Management. 
+
+Right-click on the domain, and select "Create a GPO in this domain, and Link it here..." 
+
+Name the GPO `desktop-wallpaper`. Then, under Security Filtering, remove all and add "Domain Users."
+
+In the Delegation tab, click "Advanced" and add ensure that Read and Apply Group policy is checked "Allow" for Domain Users. For Domain Computers, ensure that Read is checked "Allow," and Apply Group Policy is checked "Deny."
+
+Right-click on the GPO and Edit it. Navigate to User Configuration -> Policies -> Administrative Templates -> Desktop -> Desktop. Select Desktop Wallpaper.
+
+![gpo path](https://user-images.githubusercontent.com/70914096/116750790-0447b780-a9d1-11eb-9d37-ab6b07f8dbbd.png)
+
+Enable the policy and type the path of the wallpaper. If the wallpaper lives on a DFS share, like in the screenshot below, make sure that "Authenticated Users" have access to Read the share. 
+
+![policy](https://user-images.githubusercontent.com/70914096/116750968-4cff7080-a9d1-11eb-8b6e-7597ff4fb041.png)
+
+Apply all changes and sign into a workstation. You should see the wallpaper set!
 
 ## Creating Domain Group Policy to allow RDP between wks01 and wks02
 
