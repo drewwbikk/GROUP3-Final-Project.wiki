@@ -208,6 +208,8 @@ Now, apply the group policy and force group policy update on the applicable mach
 
 From here, you should be able to use Remote Desktop to connect to other workstations.
 
+Note: If roaming profiles are already configured, make sure to only have one active session per profile. Otherwise, roaming profiles will not be able to sync correctly to the DFS share.
+
 ## Creating Domain Security Group for Linux Sudo
 
 In Active Directory Users and Computers, create a Global Security Group called `linux-admins`. Add all users you want to have sudo on domain-joined linux machines to this security group.
