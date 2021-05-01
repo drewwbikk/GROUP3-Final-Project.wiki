@@ -2,7 +2,7 @@
 
 | Hostname        | IP & Subnet    | Gateway    | DNS Server      | Domain       |
 | --------------- | -------------- | ---------- | --------------- | -----------  |
-| util-group3   | 172.16.1.10/24| 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+| util-group3   | 172.16.1.15/24| 172.16.1.2 | 172.16.1.12, 13 | group3.local |
 
 
 Util-group is a centos7 machine, it is joined to the group3.local domain. Util also managed by mgmt02 and had a package installed with ansible. Nmtui was used to configure the hostname, and networking information. So that the network information follows the [table](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/util-group3#networking) above.   
