@@ -15,8 +15,8 @@ Welcome to the GROUP3-Final-Project wiki!
 | [[mgmt02-group3]]   | 172.16.1.151/24| ubuntu machine |   
 | [[docker-group3]]   | 172.16.1.5/24  | ubuntu machine with docker|  
 | [[util-group3]]     | 172.16.1.15/24 | utility machine |  
-| [[dfs01-group3]] |   172.16.1.98/24 | first machine to host a dfs |
-| [[dfs02-group3]] |   172.16.1.99/24 | second machine to host a dfs |
+| [dfs01-group3](dfs-group3) |   172.16.1.98/24 | first machine to host a dfs |
+| [dfs02-group3](dfs-group3) |   172.16.1.99/24 | second machine to host a dfs |
 
 
 ## Milestone deliverables:
