@@ -22,7 +22,5 @@ Welcome to the GROUP3-Final-Project wiki!
 ## Milestone Deliverables:
 
 * [[Milestone 1]]
-
 * [[Milestone 2]]
-
 * [[Milestone 3]]
