@@ -70,17 +70,17 @@ ansible-playbook -i inventory.txt roles/create_windows_domain_user.yml --ask-pas
 ```
 ![create-windows-user-run](https://user-images.githubusercontent.com/61421800/116139483-0c87b600-a6a4-11eb-91ba-81ceb7ff3188.PNG)
 
-## Using Ansible to create Linux user which can be a SSH user or one with a password
+## Using Ansible to create Linux user with a password
 
-Creating a linux user which can log in with a ssh key or a password requires for one package and one ansible collection to be installed. Run the following commands to install both.
+Creating a linux user which can log in with a password requires for one package and one ansible collection to be installed. Run the following commands to install both.
 
 ```
 ansible-galaxy install ansible.posix
 sudo apt-get install -y whois
 ```
-Next create the playbook file, so it looks similar to the screenshot below, but do not copy the password. 
+Next create the playbook file, so it looks similar to the screenshot below, but do not copy the password. [Here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/ansible/roles/create_linux_users.yml) is a link to the playbook
 
-![create_linux_user-syntax](https://user-images.githubusercontent.com/61421800/116488470-7351ce80-a860-11eb-9764-127baf4ce163.PNG)
+![create_linux_user-syntax](https://user-images.githubusercontent.com/61421800/116788679-fea5ac80-aa78-11eb-9fd6-bb2c35157923.PNG)
 
 For setting a password for a linux account it is not as simple as in a windows account as it can't be in plain text. Instead the password provided must be the hashed password. To do this use mkpasswd which needs to be installed to mgmt02 with the command
 
@@ -94,7 +94,8 @@ Now the playbook is ready, run the following command, notice the -K flag, this i
 ```
 ansible-playbook -i inventory.txt roles/create_linux_users.yml -u deployer -K
 ```
-![create_linux_user-run](https://user-images.githubusercontent.com/61421800/116488467-72b93800-a860-11eb-96fc-738440676619.PNG)
+
+![create_linux_user-run](https://user-images.githubusercontent.com/61421800/116788958-758f7500-aa7a-11eb-8b05-db0c277fe48a.PNG)
 
 ## Creating a DFS share
 
