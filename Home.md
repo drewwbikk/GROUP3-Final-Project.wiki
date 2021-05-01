@@ -14,7 +14,7 @@ Welcome to the GROUP3-Final-Project wiki!
 | [dhcp02-group3](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/dhcp)          | 172.16.1.11/24 | Second DHCP server                    |   
 | [[mgmt02-group3]]          | 172.16.1.151/24| (Ubuntu) Ansible controller           |   
 | [[docker-group3]]          | 172.16.1.5/24  | (Ubuntu) Docker machine with Owncloud |  
-| [[util-group3]]            | 172.16.1.15/24 | Utility machine with                  |  
+| [[util-group3]]            | 172.16.1.15/24 | Utility machine which is managed by mgmt02              |  
 | [dfs01-group3](dfs-group3) | 172.16.1.98/24 | First DFS Replication Server          |
 | [dfs02-group3](dfs-group3) | 172.16.1.99/24 | Second DFS Replication Server         |
 
