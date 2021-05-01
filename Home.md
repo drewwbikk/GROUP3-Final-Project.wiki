@@ -19,7 +19,10 @@ Welcome to the GROUP3-Final-Project wiki!
 | [dfs02-group3](dfs-group3) |   172.16.1.99/24 | second machine to host a dfs |
 
 
-## Milestone deliverables:
-* [Milestone 1](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-1) 
-* [Milestone 2](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-2)
+## Milestone Deliverables:
+
+* [[Milestone 1]]
+
+* [[Milestone 2]]
+
 * [[Milestone 3]]
