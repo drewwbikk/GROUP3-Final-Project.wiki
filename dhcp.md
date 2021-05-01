@@ -19,11 +19,11 @@ Next dhcp was installed with the command
 ```
 yum install dhcp
 ```
-Then the configuration files where edited accordingly. On dhcp01 the file looks the following screenshot
+Then the configuration files where edited accordingly. On dhcp01 the file looks the following screenshot. The configuration file is also located [here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/dhcp02/dhcpd.conf)
 
 ![dhcp-1](https://i.ibb.co/LxgppJf/dhcpd-1.jpg)
 
-Then on dhcp02, the configuration file looks like the following screenshot
+Then on dhcp02, the configuration file looks like the following screenshot. The configuration file is also located [here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/dhcp01/dhcpd.conf))
 
 ![dhcp-2](https://i.ibb.co/syyt8Cg/dhcpd-2.jpg)
 
