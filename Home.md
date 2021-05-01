@@ -20,5 +20,6 @@ Welcome to the GROUP3-Final-Project wiki!
 
 
 ## Milestone deliverables:
-* [milestone 1](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-1) 
-* [milestone 2](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-2)
+* [Milestone 1](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-1) 
+* [Milestone 2](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/Milestone-2)
+* [[Milestone 3]]
