@@ -8,7 +8,7 @@ Welcome to the GROUP3-Final-Project wiki!
 | [[mgmt01-group3]]   | 172.16.1.14/24 | windows machine to manage other machines |   
 | [[dc01-group3]]    | 172.16.1.12/24 | first domain controller |    
 | [[dc02-group3]]     | 172.16.1.13/24 | second domain controller |
-| [[wks01-group3]]    |  DHCP   | first windows workstation|  
+| [wks01-group3]([[wks-group3]])    |  DHCP   | first windows workstation|  
 | [[wks02-group3]]    | DHCP   | second windows workstation |
 | [[dhcp01-group3]]   | 172.16.1.10/24 | first dhcp server |  
 | [[dhcp02-group3]]   | 172.16.1.11/24 | second dhcp server |   
