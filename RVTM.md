@@ -12,9 +12,9 @@
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | DEMO NEEDED |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | DEMO NEEDED | 
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | DEMO NEEDED |
-| 11 | Use Ansible to install an apt-package.| DEMO NEEDED |
-| 12 | Use Ansible to install a yum package. | DEMO NEEDED |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password.| DEMO NEEDED |
-| 14 | Use Ansible to add a new Windows domain user. | DEMO NEEDED |
+| 11 | Use Ansible to install an apt-package.| video [here](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view?usp=sharing) |
+| 12 | Use Ansible to install a yum package. | video [here](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view?usp=sharing) |
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password.| video [here](https://drive.google.com/file/d/1y5TMLmHO5Irv8B4ILcYPF6k0tQpp4Ag_/view?usp=sharing)|
+| 14 | Use Ansible to add a new Windows domain user. | video [here](https://drive.google.com/file/d/1nDMIfcSo-pBxsm0HZc5Nfim16pI9A10M/view?usp=sharing)|
 
 **Note:** All links in this table bring you to a the timestamp in the video(s) where these tests are performed. 
