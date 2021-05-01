@@ -224,3 +224,25 @@ Add the linux-admins group to the sudoers file in linux by adding the following 
 It should look like the screenshot below:
 
 ![sudoers](https://user-images.githubusercontent.com/70914096/116325115-6913cf80-a78f-11eb-9149-022ad24851b6.png)
+
+## Installing and Configuring OwnCloud
+
+First, create a directory to store the necessary files. 
+
+`mkdir my_owncloud`
+
+Create a [docker-compose.yml](https://github.com/drewwbikk/SYS265/blob/main/docker-compose.yml) file, like the one linked. 
+
+The key things in this docker-compose file to note are:
+
+* ports: `8080:80` is the configuration that redirects port 8080 when browsing to the server to 80 when connected to the host. 
+
+* database username and password: create a database username and password and use them at `<DATABASE USERNAME>` and `<DATABASE PASSWORD>`
+
+To start the application, use the following command: 
+
+`docker-compose up -d`
+
+This command will start the application and `-d` will run the containers in the background.
+
+Then, nagivate to `http://hostname:8080` and log into ownCloud with `admin/admin`.
