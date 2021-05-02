@@ -1,4 +1,9 @@
 Welcome to the GROUP3-Final-Project wiki!
+Contributors:
+* Emily Crawford
+* Drew Bikowicz
+* JJ 
+
 
 ## Machines 
  
