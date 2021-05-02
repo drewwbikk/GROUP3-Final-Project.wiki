@@ -1,5 +1,10 @@
 ## Networking
 
+| Hostname        | IP & Subnet            | Gateway    | DNS Server      | Domain       |
+| --------------- | ---------------------- | ---------- | --------------- | -----------  |
+| wks01-group3    | DHCP - 172.16.1.100/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+| wks02-group3    | DHCP - 172.16.1.101/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+
 If DHCP is set up already, run `ipconfig /renew` from command prompt. This will prompt the system to obtain a new IP address. 
 
 Otherwise, set the IPv4 address in the Adapter properties until DHCP is configured.
