@@ -6,8 +6,8 @@ Welcome to the GROUP3-Final-Project wiki!
 | -------------------------- | -------------- | ------------------------------------- | 
 | [[fw01-group3]]            | 172.16.1.2/24  | Router & Firewall                     |        
 | [[mgmt01-group3]]          | 172.16.1.14/24 | Windows Server to manage Server Cores |   
-| [[dc01-group3]]            | 172.16.1.12/24 | First domain controller               |    
-| [[dc02-group3]]            | 172.16.1.13/24 | Second domain controller              |
+| [dc01-group3](dc-group3)   | 172.16.1.12/24 | First domain controller               |    
+| [dc02-group3](dc-group3)   | 172.16.1.13/24 | Second domain controller              |
 | [wks01-group3](wks-group3) | DHCP           | First windows workstation             |  
 | [wks02-group3](wks-group3) | DHCP           | Second windows workstation            |
 | [dhcp01-group3](dhcp)      | 172.16.1.10/24 | First DHCP server                     |  
