@@ -44,7 +44,7 @@ First, create a directory to store the necessary files.
 
 `mkdir my_owncloud`
 
-Create a [docker-compose.yml](https://github.com/drewwbikk/SYS265/blob/main/docker-compose.yml) file, like the one linked. 
+Create a [docker-compose.yml](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/docker/docker-compose.yml) file, like the one linked. 
 
 The key things in this docker-compose file to note are:
 
