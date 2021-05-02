@@ -1,12 +1,16 @@
-## Demo video
+## Demo videos
 
-The following video shows:
+The following videos show:
 
-*
-*
-* 
-
-Video demonstration viewable soon
+* application deployed in util with ansible 
+* AD security group called linux-admins which can sudo in one linux systems
+* docker running an application
+* domain policy to allow remote desktop between wks01 and wks02
+* domain policy which applies a corporate wallpaper to wks01, wks02, and mgmt01 
+* domain policy which moves wks01 and wks02 users's home directory to dfs share
+* [ansible installing apt and yum packages to linux machines](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view)
+* [ansible creating local linux users with passwords](https://drive.google.com/file/d/1y5TMLmHO5Irv8B4ILcYPF6k0tQpp4Ag_/view)
+* [ansible creating a windows domain user](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view)
 
 Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
 
@@ -246,3 +250,5 @@ To start the application, use the following command:
 This command will start the application and `-d` will run the containers in the background.
 
 Then, nagivate to `http://hostname:8080` and log into ownCloud with `admin/admin`.
+
+![image](https://user-images.githubusercontent.com/61421800/116824194-ef952c00-ab56-11eb-93bd-da96f123b30c.png)
