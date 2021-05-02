@@ -252,3 +252,33 @@ This command will start the application and `-d` will run the containers in the 
 Then, nagivate to `http://hostname:8080` and log into ownCloud with `admin/admin`.
 
 ![image](https://user-images.githubusercontent.com/61421800/116824194-ef952c00-ab56-11eb-93bd-da96f123b30c.png)
+
+
+## Installing Redis with ansible on util
+On mgmt02, install two roles from ansible galaxy
+```
+ansible-galaxy install geerlingguy.epel-repo -p /roles
+ansible-galaxy install geerlingguy.redis -p /roles
+```
+
+Then create a playbook which looks like the following screenshot. The file is also located [here](https://github.com/drewwbikk/GROUP3-Final-Project/blob/main/mgmt02/ansible/roles/redis.yml)
+
+![redis-yml-syntax](https://user-images.githubusercontent.com/61421800/116829589-83282600-ab72-11eb-8981-12e73bab6459.PNG)
+
+Next run the playbook with the command
+
+```
+ansible-playbook -i inventory.txt roles/redis -u deployer -K
+```
+Then enter the password for the deployer user when prompted
+
+![redis-playbook-run](https://user-images.githubusercontent.com/61421800/116829869-71e01900-ab74-11eb-8345-78aca1319186.PNG)
+
+On util, redis is now installed.
+
+![util-redis](https://user-images.githubusercontent.com/61421800/116829870-71e01900-ab74-11eb-9afd-b7302ba29dcb.PNG)
+
+
+
+
+
