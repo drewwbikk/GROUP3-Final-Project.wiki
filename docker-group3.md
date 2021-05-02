@@ -1,6 +1,6 @@
 | Hostname        | IP & Subnet    | Gateway    | DNS Server      | Domain       |
 | --------------- | -------------- | ---------- | --------------- | -----------  |
-| mgmt02-group3   | 172.16.1.151/24| 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+| docker-group3   | 172.16.1.5/24  | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
 
 configuration files
 
