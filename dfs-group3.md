@@ -7,9 +7,6 @@
 
 For these machines, free IP addresses outside of the DHCP range were chosen. 
 
-DFS01       172.16.1.98
-DFS02       172.16.1.99
-
 To change network settings, use the `sconfig` command.
 
 After configuration, network settings should look similar to the screenshot below:
