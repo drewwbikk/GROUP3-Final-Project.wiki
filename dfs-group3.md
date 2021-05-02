@@ -1,5 +1,10 @@
 ## Networking
 
+| Hostname        | IP & Subnet    | Gateway    | DNS Server      | Domain       |
+| --------------- | -------------- | ---------- | --------------- | -----------  |
+| dfs01-group3    | 172.16.1.98/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+| dfs02-group3    | 172.16.1.99/24 | 172.16.1.2 | 172.16.1.12, 13 | group3.local |
+
 For these machines, free IP addresses outside of the DHCP range were chosen. 
 
 DFS01       172.16.1.98
