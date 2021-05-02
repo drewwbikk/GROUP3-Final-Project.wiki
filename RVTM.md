@@ -12,9 +12,9 @@
 | 8 | Create a Domain Group Policy that allows W1 + W2 to remote desktop between one another. | [Milestone 3.2 - 3:29](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=3m29s) |
 | 9 | Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1. | [Milestone 3.2 - 2:26](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=2m26s) | 
 | 10 | Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. | [Milestone 3.2 - 5:28](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=5m28s) |
-| 11 | Use Ansible to install an apt-package.| [Milstone 3.3 - 0:00](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view?usp=sharing) |
-| 12 | Use Ansible to install a yum package. | [Milstone 3.3 - 0:00](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view?usp=sharing) |
-| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password.| [Milstone 3.3 - 0:00](https://drive.google.com/file/d/1y5TMLmHO5Irv8B4ILcYPF6k0tQpp4Ag_/view?usp=sharing)|
-| 14 | Use Ansible to add a new Windows domain user. | [Milstone 3.3 - 0:00](https://drive.google.com/file/d/1nDMIfcSo-pBxsm0HZc5Nfim16pI9A10M/view?usp=sharing)|
+| 11 | Use Ansible to install an apt-package.| [Milestone 3.3](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view?usp=sharing) |
+| 12 | Use Ansible to install a yum package. | [Milestone 3.3](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view?usp=sharing) |
+| 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password.| [Milestone 3.4](https://drive.google.com/file/d/1y5TMLmHO5Irv8B4ILcYPF6k0tQpp4Ag_/view?usp=sharing)|
+| 14 | Use Ansible to add a new Windows domain user. | [Milestone 3.5](https://drive.google.com/file/d/1nDMIfcSo-pBxsm0HZc5Nfim16pI9A10M/view?usp=sharing)|
 
 **Note:** All links in this table bring you to a the timestamp in the video(s) where these tests are performed. 
