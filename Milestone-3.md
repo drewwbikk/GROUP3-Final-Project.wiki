@@ -3,13 +3,13 @@
 The following videos show:
 
 * Application deployed in util with ansible 
-* [AD security group called linux-admins which can sudo in one linux systems](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view)
+* [AD security group called linux-admins which can sudo in one Linux systems](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=10s)
 * Docker running an application
-* [Domain policy to allow remote desktop between wks01 and wks02](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view)
-* [Domain policy which applies a corporate wallpaper to wks01, wks02, and mgmt01](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view)
-* [Domain policy which moves wks01 and wks02 users' home directories to DFS share](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view)
-* [Ansible installing apt and yum packages to linux machines](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view)
-* [Ansible creating local linux users with passwords](https://drive.google.com/file/d/1y5TMLmHO5Irv8B4ILcYPF6k0tQpp4Ag_/view)
+* [Domain policy to allow remote desktop between wks01 and wks02](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=3m29s)
+* [Domain policy which applies a corporate wallpaper to wks01, wks02, and mgmt01](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=2m26s)
+* [Domain policy which moves wks01 and wks02 users' home directories to DFS share](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=5m28s)
+* [Ansible installing apt and yum packages to Linux machines](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view)
+* [Ansible creating local Linux users with passwords](https://drive.google.com/file/d/1y5TMLmHO5Irv8B4ILcYPF6k0tQpp4Ag_/view)
 * [Ansible creating a windows domain user](https://drive.google.com/file/d/1uySjkB0ZRao4m_x3zdoY3PESyzxSyL29/view)
 
 Link to [RVTM](https://github.com/drewwbikk/GROUP3-Final-Project/wiki/RVTM) table
