@@ -3,6 +3,7 @@ Contributors:
 * Emily Crawford
 * Drew Bikowicz
 * JJ 
+* Not Brendan Mckenney 😡 
 
 
 ## Machines 
