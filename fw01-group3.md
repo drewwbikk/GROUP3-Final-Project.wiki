@@ -1,3 +1,9 @@
+## Networking
+
+| Hostname        | WAN           | LAN           | DNS Server  | Domain       |
+| --------------- | ------------- | ------------- | ----------- | -----------  |
+| fw01-group3     | 10.0.17.12/24 | 172.16.1.2/24 | 8.8.8.8     | group3.local |
+
 ### Configure pfsense on fw01
 
 Configuring pfsense starts on fw01's command line.
