@@ -7,3 +7,6 @@
 
 To change network settings, use the `sconfig` command.
 
+The settings on both DC machines are nearly identical, except for the hostname and ip addresses. 
+![sconfig](https://user-images.githubusercontent.com/56008378/116835838-348a8400-ab92-11eb-88b7-e3ea753f31dc.png)
+![network-config](https://user-images.githubusercontent.com/56008378/116835839-348a8400-ab92-11eb-9c17-40168c4a051c.png)
