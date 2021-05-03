@@ -9,3 +9,5 @@ MGMT01 is simply another Windows Server machine with the Windows Desktop Experie
 ![sys-info](https://user-images.githubusercontent.com/56008378/116836730-ac0de280-ab95-11eb-907f-6fd9b69c5a71.png)
 
 This system is simply joined to the domain, but then manages the other servers without a GUI interface. 
+
+![server-manager](https://user-images.githubusercontent.com/56008378/116835928-aa8eeb00-ab92-11eb-995d-37b1df6d0528.png)
