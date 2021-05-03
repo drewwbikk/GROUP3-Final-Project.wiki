@@ -2,9 +2,9 @@
 
 The following videos show:
 
-* Application deployed in util with ansible 
+* [Application deployed in util with ansible](https://drive.google.com/file/d/1fw4TtdrPt82_CtGGprIKqf5PD4EECtjk/view)
 * [AD security group called linux-admins which can sudo in one Linux systems](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=10s)
-* Docker running an application
+* [Docker running an application](https://drive.google.com/file/d/1s5Qq5QICdni6k6u5m8axZbhl8E-wIRSv/view)
 * [Domain policy to allow remote desktop between wks01 and wks02](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=3m29s)
 * [Domain policy which applies a corporate wallpaper to wks01, wks02, and mgmt01](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=2m26s)
 * [Domain policy which moves wks01 and wks02 users' home directories to DFS share](https://drive.google.com/file/d/1xOlnmCK4dLvCRhLJWTEa8OkspuUTY98Q/view?t=5m28s)
