@@ -13,3 +13,5 @@ The settings on both DC machines are nearly identical, except for the hostname a
 
 After editing the configurations directly on the machines themselves, the rest of the process can be handled from Server Manager on another Windows Server machine with the Windows Desktop Experience installed. 
 ![server-manager](https://user-images.githubusercontent.com/56008378/116835928-aa8eeb00-ab92-11eb-995d-37b1df6d0528.png)
+
+From here, you simply add the Active Directory Domain Services role to each, and go through the configuration process. During this, you need to also promote each one to a domain controller so they both can manage the domain, redundantly. 
